@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find A Professional — Houston LEAD</title>
+<meta name="description" content="Browse Houston LEAD's directory of trusted professionals across Greater Houston.">
+<link rel="icon" type="image/avif" href="logo.avif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <img src="logo.avif" alt="Houston LEAD">
+      <span class="brand-text"><strong>Houston LEAD</strong><small>Lead Exchange · Networking</small></span>
+    </a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="chapters.html">Chapters</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="roster.html">Roster</a></li>
+        <li><a href="members.html">Members</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="members.html" class="btn btn-ghost btn-sm">Log In</a>
+      <a href="membership.html" class="btn btn-gold btn-sm">Join Us</a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow reveal">Member Directory</span>
+    <h1 class="reveal" data-delay="1">Find a <em class="gold">professional</em>.</h1>
+    <p class="reveal" data-delay="2">Search and filter our active member directory. Every professional listed has been vetted by their chapter and stands behind their work.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="roster-search reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg>
+      <input type="text" id="roster-search" placeholder="Search by name, profession, company, or chapter...">
+    </div>
+
+    <div class="roster-filters reveal" data-delay="1">
+      <span class="chip active" data-filter="all">All Members</span>
+      <span class="chip" data-filter="diamond">Diamond</span>
+      <span class="chip" data-filter="platinum">Platinum</span>
+      <span class="chip" data-filter="gold">Gold</span>
+    </div>
+
+    <div class="roster-grid">
+
+      <div class="member reveal" data-tier="diamond">
+        <span class="member-tier diamond">Diamond</span>
+        <div class="member-avatar">RY</div>
+        <h4>R.D. Yoder</h4>
+        <div class="role">President · Houston LEAD</div>
+        <div class="company">Yoder Growth Advisors</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Executive coaching and growth strategy for Houston-area business owners.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="diamond" data-delay="1">
+        <span class="member-tier diamond">Diamond</span>
+        <div class="member-avatar">SM</div>
+        <h4>Samantha Mercer</h4>
+        <div class="role">Estate Planning Attorney</div>
+        <div class="company">Mercer & Hale Law</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Wills, trusts, and asset protection for Texas business owners.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="platinum" data-delay="2">
+        <span class="member-tier platinum">Platinum</span>
+        <div class="member-avatar">DP</div>
+        <h4>Daniel Park</h4>
+        <div class="role">Energy Consulting</div>
+        <div class="company">Park Energy Partners</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Upstream and midstream advisory for Houston's energy sector.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="platinum">
+        <span class="member-tier platinum">Platinum</span>
+        <div class="member-avatar">AR</div>
+        <h4>Anita Reyes</h4>
+        <div class="role">Wealth Advisor</div>
+        <div class="company">Reyes Wealth Management</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Comprehensive wealth planning for entrepreneurs and family offices.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="gold" data-delay="1">
+        <span class="member-tier gold">Gold</span>
+        <div class="member-avatar">MW</div>
+        <h4>Marcus Whitfield</h4>
+        <div class="role">Commercial Real Estate</div>
+        <div class="company">Whitfield Commercial</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Office, retail, and industrial leasing across Greater Houston.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="gold" data-delay="2">
+        <span class="member-tier gold">Gold</span>
+        <div class="member-avatar">EM</div>
+        <h4>Eric Marston</h4>
+        <div class="role">Insurance Advisor</div>
+        <div class="company">Marston Risk Group</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Commercial insurance and risk advisory for small-mid market.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="diamond">
+        <span class="member-tier diamond">Diamond</span>
+        <div class="member-avatar">VO</div>
+        <h4>Vincent Okafor</h4>
+        <div class="role">Private Wealth Banker</div>
+        <div class="company">Sterling Private Bank</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Banking solutions for Houston's high-net-worth families and founders.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="platinum" data-delay="1">
+        <span class="member-tier platinum">Platinum</span>
+        <div class="member-avatar">SD</div>
+        <h4>Sarah Donovan</h4>
+        <div class="role">CPA & Tax Strategy</div>
+        <div class="company">Donovan CPA Group</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Tax planning and accounting for closely-held businesses.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="gold" data-delay="2">
+        <span class="member-tier gold">Gold</span>
+        <div class="member-avatar">CL</div>
+        <h4>Cassidy Lane</h4>
+        <div class="role">Brand & Marketing</div>
+        <div class="company">Lane Studio</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Boutique brand identity and digital marketing for service businesses.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="platinum">
+        <span class="member-tier platinum">Platinum</span>
+        <div class="member-avatar">OT</div>
+        <h4>Olivia Tran</h4>
+        <div class="role">Boutique Litigation</div>
+        <div class="company">Tran Law Firm</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Commercial and employment litigation for Houston businesses.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="gold" data-delay="1">
+        <span class="member-tier gold">Gold</span>
+        <div class="member-avatar">BH</div>
+        <h4>Benjamin Hwang</h4>
+        <div class="role">IT Services & MSP</div>
+        <div class="company">Hwang Tech Partners</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Managed IT, security, and infrastructure for SMB & mid-market.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+      <div class="member reveal" data-tier="diamond" data-delay="2">
+        <span class="member-tier diamond">Diamond</span>
+        <div class="member-avatar">HB</div>
+        <h4>Hannah Brooks</h4>
+        <div class="role">Executive Coach</div>
+        <div class="company">Brooks Executive Group</div>
+        <p style="font-size:0.86rem; color:var(--text-muted);">Leadership development for founders and senior executives.</p>
+        <div class="member-contact">
+          <a href="#">Profile</a>
+          <a href="#">Refer</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="reveal" style="text-align:center; margin-top: 4rem;">
+      <p style="color:var(--text-muted); margin-bottom: 1.5rem;">Showing 12 of 400+ active members. Sign in for the complete directory.</p>
+      <a href="members.html" class="btn btn-outline">Member Login</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="logo.avif" alt="Houston LEAD">
+        <p>Greater Houston's premier business networking, peer advisory, and growth development community. 22 chapters strong.</p>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn"><svg width="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14C2.2 0 0 2.2 0 5v14c0 2.8 2.2 5 5 5h14c2.8 0 5-2.2 5-5V5c0-2.8-2.2-5-5-5zM8 19H5V8h3v11zM6.5 6.7C5.5 6.7 4.7 5.9 4.7 5s.8-1.7 1.8-1.7 1.8.8 1.8 1.7-.8 1.7-1.8 1.7zM20 19h-3v-5.6c0-3.4-4-3.1-4 0V19h-3V8h3v1.8c1.4-2.6 7-2.8 7 2.5V19z"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.5-4.5-10-10-10S2 6.5 2 12c0 5 3.7 9.1 8.4 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7c4.7-.8 8.4-4.9 8.4-9.9z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="about.html">About LEAD</a></li><li><a href="chapters.html">Find a Chapter</a></li><li><a href="membership.html">Membership</a></li><li><a href="roster.html">Member Roster</a></li></ul></div>
+      <div><h4>Members</h4><ul><li><a href="members.html">Portal Login</a></li><li><a href="members.html">Education Station</a></li><li><a href="members.html">Send a Referral</a></li><li><a href="members.html">Member Forms</a></li></ul></div>
+      <div><h4>Connect</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="mailto:Info@HoustonLEAD.com">Info@HoustonLEAD.com</a></li><li><a href="#">Sponsorships</a></li><li><a href="#">Press & Media</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Houston LEAD. All rights reserved.</span><span>Lead Exchange And Development · <a href="mailto:Info@HoustonLEAD.com">Info@HoustonLEAD.com</a></span></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
