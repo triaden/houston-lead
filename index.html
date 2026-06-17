@@ -64,9 +64,17 @@
      ============================================================ -->
 <section class="hero">
   <div class="hero-fallback"></div>
-  <video class="hero-video" autoplay muted loop playsinline poster="">
-    <source src="hero.mp4" type="video/mp4">
-  </video>
+  <div class="hero-carousel" id="hero-carousel">
+    <video class="hero-video is-active" data-i="0" muted playsinline preload="auto">
+      <source src="clip1.mp4" type="video/mp4">
+    </video>
+    <video class="hero-video" data-i="1" muted playsinline preload="auto">
+      <source src="clip2.mp4" type="video/mp4">
+    </video>
+    <video class="hero-video" data-i="2" muted playsinline preload="auto">
+      <source src="clip3.mp4" type="video/mp4">
+    </video>
+  </div>
   <div class="hero-overlay"></div>
   <div class="hero-grain"></div>
   <div class="container hero-content">
@@ -117,9 +125,13 @@
 </section>
 
 <!-- ============================================================
-     WELCOME
+     WELCOME (with video background)
      ============================================================ -->
-<section class="section">
+<section class="section welcome-section">
+  <video class="welcome-video" autoplay muted loop playsinline preload="auto">
+    <source src="clip2.mp4" type="video/mp4">
+  </video>
+  <div class="welcome-video-overlay"></div>
   <div class="container">
     <div class="welcome-card reveal">
       <span class="eyebrow">Welcome</span>

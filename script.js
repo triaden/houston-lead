@@ -33,6 +33,54 @@
   }
 
   // ------------------------------------------------------------
+  // HERO VIDEO CAROUSEL — cross-fade 3 clips on loop
+  // ------------------------------------------------------------
+  const carousel = document.getElementById('hero-carousel');
+  if (carousel) {
+    const videos = Array.from(carousel.querySelectorAll('.hero-video'));
+    const FADE_S = 1.4; // matches CSS transition
+    let current = 0;
+    let switching = false;
+
+    // Kick off video 0 with playsinline autoplay (some browsers block)
+    const safePlay = (v) => {
+      const p = v.play();
+      if (p && typeof p.catch === 'function') p.catch(() => {});
+    };
+    videos.forEach(v => { v.muted = true; v.playsInline = true; });
+    safePlay(videos[0]);
+
+    const advance = () => {
+      if (switching) return;
+      switching = true;
+      const next = (current + 1) % videos.length;
+      // Prime next video from start
+      try { videos[next].currentTime = 0; } catch (e) {}
+      safePlay(videos[next]);
+      // Cross-fade
+      videos[next].classList.add('is-active');
+      videos[current].classList.remove('is-active');
+      // After fade, pause the old one so we don't waste GPU
+      setTimeout(() => {
+        try { videos[current].pause(); } catch (e) {}
+        current = next;
+        switching = false;
+      }, FADE_S * 1000);
+    };
+
+    videos.forEach(v => {
+      // Cross-fade when approaching end (smoother than waiting for 'ended')
+      v.addEventListener('timeupdate', () => {
+        if (!v.classList.contains('is-active')) return;
+        if (!v.duration || isNaN(v.duration)) return;
+        if (v.duration - v.currentTime <= FADE_S && !switching) advance();
+      });
+      // Safety net: if 'timeupdate' missed, ended fires
+      v.addEventListener('ended', () => { if (v.classList.contains('is-active')) advance(); });
+    });
+  }
+
+  // ------------------------------------------------------------
   // NAV: scrolled state
   // ------------------------------------------------------------
   const nav = document.querySelector('.nav');

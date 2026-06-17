@@ -270,13 +270,23 @@ p { color: var(--text-dim); }
   padding-top: 6rem;
 }
 
+.hero-carousel {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: #050510;
+}
+
 .hero-video {
   position: absolute;
   inset: 0;
   width: 100%; height: 100%;
   object-fit: cover;
-  z-index: -2;
+  opacity: 0;
+  transition: opacity 1.4s ease-in-out;
+  pointer-events: none;
 }
+.hero-video.is-active { opacity: 1; }
 
 .hero-fallback {
   position: absolute;
@@ -421,8 +431,39 @@ p { color: var(--text-dim); }
 /* ============================================================
    WELCOME / TEXT BLOCKS
    ============================================================ */
+.welcome-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.welcome-video {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  filter: brightness(0.55) saturate(0.85);
+}
+
+.welcome-video-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(10,10,10,0.7) 0%, rgba(10,10,10,0.4) 50%, rgba(10,10,10,0.85) 100%),
+    radial-gradient(ellipse at 50% 50%, rgba(26, 35, 126, 0.35) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.welcome-section .container {
+  position: relative;
+  z-index: 2;
+}
+
 .welcome-card {
-  background: linear-gradient(135deg, var(--card) 0%, var(--bg-2) 100%);
+  background: linear-gradient(135deg, rgba(26, 26, 46, 0.78) 0%, rgba(22, 22, 32, 0.78) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
   border-left: 3px solid var(--gold);
   padding: 4rem 4.5rem;
   border-radius: 4px;
